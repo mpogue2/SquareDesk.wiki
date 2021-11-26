@@ -1,6 +1,6 @@
 ## Welcome to the SquareDesk wiki!
 
-Latest SquareDeskPlayer version: **0.8.1** (Mac OS X), **0.8.1** (Windows)
+Latest SquareDeskPlayer version: **0.9.5** (Mac OS X)
 
 > [SquareDesk.net website](http://squaredesk.net)  
 > [[SquareDesk Manual|SquareDesk Manual]]
