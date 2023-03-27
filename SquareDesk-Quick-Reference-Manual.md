@@ -16,7 +16,7 @@ I'm looking for general comments, specific comments, suggestions, and especially
 
 ### Windows (no longer supported -- contact me if you are interested in supporting it!)
 
-## Getting started (Mac OS X)
+## Installing SquareDesk (Mac OS X)
 
 1. If you have an Intel Mac, make sure you are running Mac OS X 11.7 (Big Sur) or later.  If you have an Apple Silicon M1 Mac, make sure you are running Mac OS X 13.2 (Ventura) or later. Earlier versions of Mac OS may only partially work.  But, let me know what you find!
 
