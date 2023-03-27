@@ -100,8 +100,8 @@ For example, you might want to put Christmas patter records into <Music Director
     SquareDesk now uses a “zero touch” method for determining when the break starts and ends. This method doesn't require remembering to click a button to start the break. Whenever your singing call ends (or any other non-patter song ends), the break will automatically start. If you pause your patter for more than 30 seconds, the break will also automatically start (minus the 30 seconds that have already elapsed). You can restart the break timer by clicking once on the “BK=mm:ss” text.
 
     **Patter Timer**: SquareDesk keeps track of how long you have been playing Patter. If your patter has gone on for more than M minutes (you choose M), a red message will appear (“LONG TIP”), to remind you to move on to the singing call, or to give the dancers a break.
-SquareDesk now uses a “zero touch” method for determining when the patter section of the tip starts and ends. This method doesn't require remembering to click a button to start the patter timer. Whenever you play patter, the patter timer will start. If you pause your patter
-for less than 30 seconds, you'll stay in Patter mode. You can restart the patter timer by clicking once on the “PT=mm:ss” text, or by pressing the PERIOD key, or by clicking on the STOP button.
+
+    SquareDesk now uses a “zero touch” method for determining when the patter section of the tip starts and ends. This method doesn't require remembering to click a button to start the patter timer. Whenever you play patter, the patter timer will start. If you pause your patter for less than 30 seconds, you'll stay in Patter mode. You can restart the patter timer by clicking once on the “PT=mm:ss” text, or by pressing the PERIOD key, or by clicking on the STOP button.
 
     **30 second warning**: When checked, will play the <MusicDirectory>/soundfx/thirty_second_warning.mp3” file (without stopping the music). The default sound is a verbal warning, but you can overwrite this file with any sound you prefer.
 
@@ -109,16 +109,16 @@ for less than 30 seconds, you'll stay in Patter mode. You can restart the patter
 
     **Show time remaining**: Select this option, if you prefer to see Time Remaining in the song, rather than the current time within the song.
 
-    ** Turn on Airplane Mode**: This setting is no longer used.
+    **Turn on Airplane Mode**: This setting is no longer used.
 
-    ** Animation dropdown menu**: Controls how fast the dancers move from call to call on the SD page.  Note that dancers do NOT move on a normal dance path, they just move directly from start position to end position.  (This is different from the way Taminations works.)
+    **Animation dropdown menu**: Controls how fast the dancers move from call to call on the SD page.  Note that dancers do NOT move on a normal dance path, they just move directly from start position to end position.  (This is different from the way Taminations works.)
 
-    ** Automatic enter to force "subsidiary call**:  Controls how Subsidiary calls work in SD.
+    **Automatic enter to force "subsidiary call**:  Controls how Subsidiary calls work in SD.
 
-    ** Allow in/out and loop editing only when lyrics editing is unlocked**: Check this box, if you want to prevent accidental changes to in/out loop points.
+    **Allow in/out and loop editing only when lyrics editing is unlocked**: Check this box, if you want to prevent accidental changes to in/out loop points.
 
-    ** Swap Input and Available Calls sides**: Controls the visual layout of panes in SD.
+    **Swap Input and Available Calls sides**: Controls the visual layout of panes in SD.
 
 ## Global FX
 
-This tab is no obsolete, and the controls in this pane are no longer functional.
+This tab is now obsolete, and the controls in this pane are no longer functional.
