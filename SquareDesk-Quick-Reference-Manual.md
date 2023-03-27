@@ -132,7 +132,7 @@ This Preferences tab is now obsolete, and the controls in this pane are no longe
 1. **STOP button**: stops playback, and rewinds the play position to the beginning. Pressing the ESC key twice will first clear the search fields, and then will stop playback.
 2. **PLAY/PAUSE button**: if the player is currently NOT playing, pressing this button will begin playback. If the player is already playing, pressing this button will pause playback at the current position.
 3. **PREVIOUS/NEXT SONG buttons**: stops playback, and loads the previous/next song visible in the song list.
-4. **Music slider**: you can click and drag the music slider button at any time to move the play position to a new spot. Clicking on the music slider to the right or left of the current play position will move the play position to that spot.
+4. **Music slider**: you can click and drag the music slider button at any time to move the play position to a new spot. Clicking on the music slider to the right or left of the current play position will move the play position to that spot.  Blue brackets ('[' and ']') indicate the loop points, which can be set on the Patter tab.
 5. **Tempo slider**: changes the tempo, without changing the pitch. This setting is remembered on a per-song basis.
 6. **Pitch slider**: changes the pitch, without changing the tempo. This setting is remembered on a per-song basis.
 7. **Volume slider**: changes the volume of the song. Note that the main system volume control will affect the volume of all songs. This setting is remembered on a per-song basis.
