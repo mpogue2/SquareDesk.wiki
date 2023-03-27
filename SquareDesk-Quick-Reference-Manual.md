@@ -125,7 +125,67 @@ This Preferences tab is now obsolete, and the controls in this pane are no longe
 
 ## Music Tab
 
-TBD
+### Music controls
+
+1. **STOP button**: stops playback, and rewinds the play position to the beginning. Pressing the ESC key twice will first clear the search fields, and then will stop playback.
+2. **PLAY/PAUSE button**: if the player is currently NOT playing, pressing this button will begin playback. If the player is already playing, pressing this button will pause playback at the current position.
+3. **PREVIOUS/NEXT SONG buttons**: stops playback, and loads the previous/next song visible in the song list.
+4. **Music slider**: you can click and drag the music slider button at any time to move the play position to a new spot. Clicking on the music slider to the right or left of the current play position will move the play position to that spot.
+5. **Tempo slider**: changes the tempo, without changing the pitch. This setting is remembered on a per-song basis.
+6. **Pitch slider**: changes the pitch, without changing the tempo. This setting is remembered on a per-song basis.
+7. **Volume slider**: changes the volume of the song. Note that the main system volume control will affect the volume of all songs. This setting is remembered on a per-song basis.
+8. **Mix slider**: changes the balance between the L and R channels.
+9. **Type, Label, Title fields**: typing anything in these fields will narrow the search. Press ESC
+once or press the Clear Search button to clear this field.
+10. **Three-band EQ sliders (B/M/T)**: changes the Bass, Midrange, and Treble. These settings
+are remembered on a per-song basis.
+11. **VU meter**: shows the instantaneous audio output level (Green = OK, Red = High)
+12. **Patter Timer (PT)**: shows how much time you've been playing patter. Click once on the
+“PT=MM:SS” (when visible) to reset the Patter Timer to zero.
+13. **Music list**: shows all of the music in your Music Directory. Click on a column heading to
+sort that column. Right click (or Control-click) on a song to get a song-specific context menu (e.g. add to playlist, or reveal in Finder).
+
+### Playlists (the “#” column in the song list)
+
+A Playlist is an ordered list of songs, saved in a Playlist File (either a .csv or .m3u file).
+
+You can put Playlists anywhere you like on your hard drive, but remember that they contain the full pathname to your songs. If you move the songs themselves, your current playlists will not find them.
+
+To **add an item** to a Playlist, or to move an existing song to the top/bottom of a Playlist, you can either:
+1. Select Playlist > Add to Playlist > at TOP (Mac OS shortcut: ⇧ ⌘ ←)
+2. Select Playlist > Add to Playlist > at BOTTOM (Mac OS shortcut: ⇧ ⌘ →)
+3. Right Click (or Control-click) on a song: Add to TOP of Playlist
+4. Right Click (or Control-click) on a song: Add to BOTTOM of Playlist
+5. Manually add a number to a song in the “#” column.
+
+NOTE: You'll need to click on the blank area in a cell, and then click again a few seconds later (it works just like you change a filename in the Finder/Explorer).
+
+After setting some numbers, you probably want to click on the # column header to sort by number. Songs will be written to the Playlist in “#” order.
+
+Once an item on the Playlist is selected, you can easily **move it up/down** in the playlist order:
+1. Select Playlist > Move song > UP in Playlist (Mac OS shortcut: ⇧ ⌘ ↑)
+2. Select Playlist > Move song > DOWN in Playlist (Mac OS shortcut: ⇧ ⌘ ↓)
+3. Right Click (or Control-click) on a song: Move to TOP of Playlist
+4. Right Click (or Control-click) on a song: Move UP in Playlist
+5. Right Click (or Control-click) on a song: Move DOWN in Playlist
+6. Right Click (or Control-click) on a song: Move to BOTTOM of Playlist
+
+To **remove an item** from the Playlist:
+1. Select Playlist > Remove from Playlist (Mac OS shortcut: ⇧ ⌘ ⌫ )
+2. Right Click on a song: Remove from Playlist
+
+> HINT: You could put the same number on more than one song, but when that Playlist loads again, the order might not be the same. It's a lot more predictable to give each song in the Playlist a unique number.
+
+To **go to the next/previous song** in the Playlist:
+1. Click on the >>| button to go to the next song in the song list. 
+2. Click on the |<< button to go to the previous song in the song list.
+
+> NOTE: These buttons do not go to the next numbered song, they go to the next song in the currently visible sort order. If you want to go to the next song in playlist, make sure that the songs are sorted by the “#” column.
+
+To **clear** the Playlist:
+1. Select Playlists > Clear Playlist to clear all the Playlist numbers. The Tempo and Pitch you've selected in the current session are not affected.
+   
+> Hint: You could setup a playlist for each Club you call for, or try the Sessions feature.
 
 ## Lyrics/Patter tab
 
