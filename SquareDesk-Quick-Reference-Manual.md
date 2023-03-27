@@ -20,7 +20,7 @@ Apple Silicon M1 Mac system + Mac OS X (Ventura or later)
 
 1. If you have an Intel Mac, make sure you are running Mac OS X 11.7 (Big Sur) or later.  If you have an Apple Silicon M1 Mac, make sure you are running Mac OS X 13.2 (Ventura) or later. Earlier versions of Mac OS may only partially work.  But, let me know what you find!
 
-2. Install SquareDesk by first double-clicking on the `SquareDesk_<version>.dmg` file. Then, drag the SquareDesk icon to the Applications icon.  This makes a copy of SquareDesk in your Applications folder.
+2. Install SquareDesk by first double-clicking on the `SquareDesk_&lt;version&gt;.dmg` file. Then, drag the SquareDesk icon to the Applications icon.  This makes a copy of SquareDesk in your Applications folder.
 
 3. If you ever need to uninstall, just drag SquareDesk from your Applications folder to the Trash.
 
@@ -34,7 +34,7 @@ Note that the Startup Wizard won't actually do anything until you click on “Do
 
 ### Manual Startup
 
-1. When you first start up SquareDesk, it will create a "Music Directory" for you, called "/Users/<your user name>/SquareDeskMusic".  Everything that SquareDesk needs is contained in this directory.  You can change which folder is used for SquareDesk at any time (see Preferences).
+1. When you first start up SquareDesk, it will create a "Music Directory" for you, called "/Users/&lt;your user name&gt;/SquareDeskMusic".  Everything that SquareDesk needs is contained in this directory.  You can change which folder is used for SquareDesk at any time (see Preferences).
 
 2. Within that Music Directory, create the following subdirectories/folders: patter, singing, vocals, xtras. You can actually use any names you like, but the names “patter”, “singing”, “vocals”, and “xtras” are special, and will be specially colored in the music selection pane. These names and colors can be customized in the Preference dialog.
 
