@@ -142,14 +142,15 @@ once or press the Clear Search button to clear this field.
 10. **Three-band EQ sliders (B/M/T)**: changes the Bass, Midrange, and Treble. These settings
 are remembered on a per-song basis.
 11. **VU meter**: shows the instantaneous audio output level (Green = OK, Red = High)
-12. **Patter Timer (PT)**: shows how much time you've been playing patter. Click once on the
-“PT=MM:SS” (when visible) to reset the Patter Timer to zero.
-13. **Music list**: shows all of the music in your Music Directory. Click on a column heading to
+12. ** Time-in-song/Song length**: shows where you are (minutes:seconds) within the song
+13. **Patter Timer**: shows how much time you've been playing patter. Click once on the “MM:SS” (when visible) to reset the Patter Timer to zero, or press the STOP button, or press the PERIOD key on the keyboard.  Automatically becomes an automatic **Break Timer**, when the song is no longer playing for at least 30 seconds.
+14. **Music list**: shows all of the music in your Music Directory. Click on a column heading to
 sort that column. Right click (or Control-click) on a song to get a song-specific context menu (e.g. add to playlist, or reveal in Finder).
+15. **Analog/digital clock**: When clock coloring is enabled, shows (by color) around the edge of the analog clock what you've been playing and when.  This is another way to see how long a break has been going on, or whether you're behind on your current tip schedule.
 
 ### Playlists (the “#” column in the song list)
 
-A Playlist is an ordered list of songs, saved in a Playlist File (either a .csv or .m3u file).
+A Playlist is an ordered list of songs, saved in a Playlist File (a CSV file, so it's human-readable).
 
 You can put Playlists anywhere you like on your hard drive, but remember that they contain the full pathname to your songs. If you move the songs themselves, your current playlists will not find them.
 
