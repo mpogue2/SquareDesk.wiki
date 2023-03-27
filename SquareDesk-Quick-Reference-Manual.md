@@ -9,8 +9,8 @@ I'm looking for general comments, specific comments, suggestions, and especially
 ## Prerequisites
 
 ### Mac OS
-- Intel X86 Mac system + Mac OS X (Big Sur or later), OR
-- Apple Silicon M1 Mac system + Mac OS X (Ventura or later)
+- Intel X86 Mac system + Mac OS X 11.7 (Big Sur or later), OR
+- Apple Silicon M1 Mac system + Mac OS X 13.2 (Ventura or later)
 
 ### Linux (coming soon)
 
