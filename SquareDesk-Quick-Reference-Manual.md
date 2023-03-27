@@ -125,6 +125,8 @@ This Preferences tab is now obsolete, and the controls in this pane are no longe
 
 ## Music Tab
 
+![image](https://user-images.githubusercontent.com/6316003/227836051-442fd8bd-cf7d-4443-ac3f-863c0b3ecb1a.png)
+
 ### Music controls
 
 1. **STOP button**: stops playback, and rewinds the play position to the beginning. Pressing the ESC key twice will first clear the search fields, and then will stop playback.
@@ -189,13 +191,19 @@ To **clear** the Playlist:
 
 ## Lyrics/Patter tab
 
+![image](https://user-images.githubusercontent.com/6316003/227836178-5432d4e0-f914-43fd-b5de-49656873e621.png)
+
 TBD
 
 ## SD tab
 
+![image](https://user-images.githubusercontent.com/6316003/227836307-0a685439-d79f-4fd4-a240-04f391cba55b.png)
+
 TBD
 
 ## Dance Programs tab
+
+![image](https://user-images.githubusercontent.com/6316003/227836356-d6125255-a734-4ef4-b7fe-b31ac6a3c08d.png)
 
 It is convenient to track what you've taught in your classes using the Dance Programs tab. If you have a custom teaching order, create a file in <MusicDirectory>/Reference/XXX.YYYY.txt, where 0XX is a three-digit number starting with zero, and YYY is the name of the teaching order.
 
@@ -216,5 +224,7 @@ Click on a checkbox to mark that call taught. The date will be automatically rec
 Click Clear Checks, to clear all of the checkmarks (e.g. if the class is starting again).
 
 ## Reference tab
+
+![image](https://user-images.githubusercontent.com/6316003/227836390-4492f605-c045-4955-baa7-05e6c794add7.png)
 
 A .txt, .pdf, or .htm file placed into <MusicDirectory>/reference will show up here. Each file will show up as a separate tab. If your filename starts with a three digit number starting with “1”, you can control the order that the documents will show up as tabs. For example, “100.Basic Definitions.pdf” (a Callerlab definitions document) would show up as the first tab.
