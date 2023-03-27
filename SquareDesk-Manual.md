@@ -121,4 +121,40 @@ For example, you might want to put Christmas patter records into <Music Director
 
 ## Global FX
 
-This tab is now obsolete, and the controls in this pane are no longer functional.
+This Preferences tab is now obsolete, and the controls in this pane are no longer functional.
+
+## Music Tab
+
+TBD
+
+## Lyrics/Patter tab
+
+TBD
+
+## SD tab
+
+TBD
+
+## Dance Programs tab
+
+It is convenient to track what you've taught in your classes using the Dance Programs tab. If you have a custom teaching order, create a file in <MusicDirectory>/Reference/XXX.YYYY.txt, where 0XX is a three-digit number starting with zero, and YYY is the name of the teaching order.
+
+The XXX number determines the order in the Dance Program dropdown list. The YYY is the name that will appear in the dropdown list.
+Inside that file, each line should have a Teach order number/name, a comma, and the name of the call.
+
+For example, `010.Blast Class.txt` might look like this:
+
+`1, Circle Left / Circle Right`
+
+`2, Forward and Back`
+
+`3, Dosado / Dosado to a Wave`
+
+`4, Swing`
+
+Click on a checkbox to mark that call taught. The date will be automatically recorded.
+Click Clear Checks, to clear all of the checkmarks (e.g. if the class is starting again).
+
+## Reference tab
+
+A .txt, .pdf, or .htm file placed into <MusicDirectory>/reference will show up here. Each file will show up as a separate tab. If your filename starts with a three digit number starting with “1”, you can control the order that the documents will show up as tabs. For example, “100.Basic Definitions.pdf” (a Callerlab definitions document) would show up as the first tab.
