@@ -20,7 +20,7 @@ I'm looking for general comments, specific comments, suggestions, and especially
 
 1. If you have an Intel Mac, make sure you are running Mac OS X 11.7 (Big Sur) or later.  If you have an Apple Silicon M1 Mac, make sure you are running Mac OS X 13.2 (Ventura) or later. Earlier versions of Mac OS may only partially work.  But, let me know what you find!
 
-2. Install SquareDesk by first double-clicking on the `SquareDesk_&lt;version&gt;.dmg` file. Then, drag the SquareDesk icon to the Applications icon.  This makes a copy of SquareDesk in your Applications folder.
+2. Install SquareDesk by first double-clicking on the `SquareDesk_<version>.dmg` file. Then, drag the SquareDesk icon to the Applications icon.  This makes a copy of SquareDesk in your Applications folder.
 
 3. If you ever need to uninstall, just drag SquareDesk from your Applications folder to the Trash.
 
