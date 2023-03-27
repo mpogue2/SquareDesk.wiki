@@ -8,13 +8,13 @@ I'm looking for general comments, specific comments, suggestions, and especially
 
 ## Prerequisites
 
-- Mac OS
-Intel X86 Mac system + Mac OS X (Big Sur or later)
-Apple Silicon M1 Mac system + Mac OS X (Ventura or later)
+### Mac OS
+- Intel X86 Mac system + Mac OS X (Big Sur or later), OR
+- Apple Silicon M1 Mac system + Mac OS X (Ventura or later)
 
-- Linux (coming soon)
+### Linux (coming soon)
 
-- Windows (no longer supported -- contact me if you are interested in supporting it!)
+### Windows (no longer supported -- contact me if you are interested in supporting it!)
 
 ## Getting started (Mac OS X)
 
@@ -24,7 +24,7 @@ Apple Silicon M1 Mac system + Mac OS X (Ventura or later)
 
 3. If you ever need to uninstall, just drag SquareDesk from your Applications folder to the Trash.
 
-## Start using SquareDesk (MacOS)
+## Start using SquareDesk
 
 ### Optional Startup Wizard
 
