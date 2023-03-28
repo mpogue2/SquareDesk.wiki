@@ -54,7 +54,7 @@ Note that the Startup Wizard won't actually do anything until you click on “Do
 
 7. Loading music for playback: Double-click on a music file to load it. When loaded, the title of the song (without the Label part) will appear above the time bar. 
 
-> Note that double-clicking will not start playback immediately (unless you want it to, see the Autostart Playback feature below).
+> Note that double-clicking will not start playback immediately (unless you want it to. To do this, go to the Music menu and enable the Autostart Playback option).
 
 8. You can then play/pause the music, and change tempo and pitch and volume independently. There's also a 3-band Equalizer (EQ) to balance the bass, midrange, and treble of your music. The Mix slider (aka “Balance”) is designed for balancing music/background vocals, where music is on the L channel, and BGV's are on the R channel (Riverboat has a number of releases that have this feature).
 
