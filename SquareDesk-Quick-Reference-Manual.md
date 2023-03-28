@@ -194,7 +194,45 @@ To **clear** the Playlist:
 
 ![image](https://user-images.githubusercontent.com/6316003/227836178-5432d4e0-f914-43fd-b5de-49656873e621.png)
 
-TBD
+The Lyrics tab provides a separate tab for Lyrics (or Patter) text associated with a song.  Currently, the lyrics must either be:
+
+1. a .htm, or .html file located in the same directory as the singing call, or in a folder called "lyrics" in your music directory, with a filename that is similar to the MP3's filename (e.g. “ABC 123 - Rocky Top.htm” or “ABC 123 - Rocky Top.html” would be the cuesheets that go with “ABC 123 - Rocky Top.mp3”), or
+
+2. [MAC ONLY] embedded in the MP3 file itself (NOTE: iTunes/Mac can add lyrics to an MP3 file: select the file, right click and choose Get Info, and click on the Lyrics tab).
+
+In either case, if lyrics are available, the “Lyrics” tab will change to “*Lyrics” (with a star) to indicate that lyrics are available.  Click on the Lyrics tab to view the lyrics.  While in the Lyrics tab, you can scroll up and down with the mouse wheel, or using Page Up/Down keys.
+
+### Downloading matching cuesheets
+To download lyrics that might match your singing calls, you don't have to download all the lyrics for all singing calls.  Choose File > Download Matching Cuesheets..., and we'll check to see which cuesheet/lyrics files might match, and we'll download them for you, to the <MusicDirectory>/lyrics/downloaded folder.
+
+If more than one cuesheet/lyrics file name matches the currently loaded song, all of the matches are available in a dropdown menu on the Lyrics/Patter tab.  Choose the one you want, and SquareDesk will remember your choice the next time that song is loaded.  
+
+The matching function is "fuzzy", that is, the cuesheet name does not need to be an exact match to the MP3 filename.  Any name that is "close" will show up in the dropdown menu.  You have some control over this in Preferences.  If "Music Names" is set to "Best Guess", then all of the following will probably match to "ABC 123 - Rocky Top.mp3":
+
+- "ABC123-Rocky Top (fast).htm"
+- "Rocky Top - ABC123.html"
+- "This is Rocky Top.htm"
+
+### In and Out points
+On the Lyrics tab, you can also set end-of-Introduction (“Intro”)  and start-of-last-section (“Outro” = opposite of “Intro”) points for singing calls. By doing so, the colors that indicate which verse you're in will show the correct times.  These settings will be remembered on a per-song basis.
+
+### Loop points for patter
+When a Patter song is loaded, the "Lyrics" tab becomes the “Patter” tab.  You can have text associated with Patter songs, using the same file naming scheme as for Lyrics.  If Patter is loaded, the Intro/Outro buttons become Start and End Loop buttons.  
+
+Use the Test Loop button to hear the last 5 seconds of patter before the End Loop point, and to hear the jump back to the Start Loop point.  This is a fast way to check for a "seamless" loop. Use the numeric loop fields to set the loop points accurate to the millisecond.
+
+### Editing cuesheets
+When Lyrics/Patter text is loaded, you edit that text, by clicking on the UNLOCK FOR EDITING button.  When done, click Save As... to save your changes under a new name.
+
+- When editing text, select the text, then click a button to change the formatting.
+- To clear all formatting, select the text, then click Clear Formatting.
+- Text can have only one of the following formats:  Title, Label, Artist, Header, Lyrics.
+- Any text can also be made bold or italic.
+
+> Note that SquareView uses a separate file called "cuesheet2.css" to indicate what colors are used.
+SquareDesk does NOT use that file, and SquareDesk will try hard to clean up your cuesheet, by embedding
+a CSS file (making each cuesheet self-contained).  SquareDesk will also delete almost all of the junk 
+that MS Word adds when converting a Word doc to HTML.
 
 ## SD tab
 
