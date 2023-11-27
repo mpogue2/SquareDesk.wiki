@@ -170,6 +170,18 @@ SquareDesk does NOT use that file, and SquareDesk will try hard to clean up your
 a CSS file (making each cuesheet self-contained).  SquareDesk will also delete almost all of the junk 
 that MS Word adds when converting a Word doc to HTML.
 
+## SD Tab (Dark Mode)
+
+![SDTab](https://github.com/mpogue2/SquareDesk/assets/6316003/a821f969-9538-49f6-9d8b-6603ac609a94)
+
+TBD
+
+## Reference Tab (Dark Mode)
+
+![ReferenceTab](https://github.com/mpogue2/SquareDesk/assets/6316003/5258de4b-f453-4033-a2c1-dd57716767c1)
+
+TBD
+
 ## Music Tab (Light Mode, compatibility with older versions of SquareDesk)
 
 ![image](https://user-images.githubusercontent.com/6316003/227836051-442fd8bd-cf7d-4443-ac3f-863c0b3ecb1a.png)
