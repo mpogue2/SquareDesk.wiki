@@ -137,18 +137,17 @@ This Preferences tab is now obsolete, and the controls in this pane are no longe
 8. **Test Loop**: Starts playback about 5 seconds before the Loop End position, allowing you to hear how "seamless" the loop transition is.
 9. **Pitch slider**: changes the pitch, without changing the tempo. This setting is remembered on a per-song basis.
 10. **Tempo slider**: changes the tempo, without changing the pitch. This setting is remembered on a per-song basis.
-7. **Volume slider**: changes the volume of the song. Note that the main system volume control will affect the volume of all songs. This setting is remembered on a per-song basis.
-8. **Mix slider**: changes the balance between the L and R channels.
-9. **Type, Label, Title fields**: typing anything in these fields will narrow the search. Press ESC
-once or press the Clear Search button to clear this field.
-10. **Three-band EQ sliders (B/M/T)**: changes the Bass, Midrange, and Treble. These settings
-are remembered on a per-song basis.
-11. **VU meter**: shows the instantaneous audio output level (Green = OK, Red = High)
-12. ** Time-in-song/Song length**: shows where you are (minutes:seconds) within the song
-13. **Patter Timer**: shows how much time you've been playing patter. Click once on the “MM:SS” (when visible) to reset the Patter Timer to zero, or press the STOP button, or press the PERIOD key on the keyboard.  Automatically becomes an automatic **Break Timer**, when the song is no longer playing for at least 30 seconds.
-14. **Music list**: shows all of the music in your Music Directory. Click on a column heading to
-sort that column. Right click (or Control-click) on a song to get a song-specific context menu (e.g. add to playlist, or reveal in Finder).
-15. **Analog/digital clock**: When clock coloring is enabled, shows (by color) around the edge of the analog clock what you've been playing and when.  This is another way to see how long a break has been going on, or whether you're behind on your current tip schedule.
+11. **VU Meter**: dynamically shows the current L and R levels (or LR in Force Mono mode).  (Green = OK, Yellow = Caution, Red = High)
+12. **Volume slider**: changes the volume of the song. Note that the main system volume control will affect the volume of all songs. This setting is remembered on a per-song basis.
+13. **Three-band EQ sliders (B/M/T)**: changes the Bass, Midrange, and Treble. These settings are remembered on a per-song basis.
+14. **Clock**: current time.  There is also a "clock coloring" mode which (if turned on in Preferences) will show the type of what was played for each minute.  This can be used to easily see when tips began and ended, and break time.
+15. **Multi-search field**: typing anything in this field will narrow the search in the Song Table. Press ESC once or click on the X to clear this field.  Press Cmd-F to move the cursor to this field.  You can also use colons to separate Type:Label:Title fields (for example, "sing:RIV:Ready" would find all the songs that are singing calls, from Riverboat, where the title contains 'ready').
+16. **Track filters**: Double-click to move a filter to the next empty palette slot.  Displays tracks from individual music directory folders. Right-click context menus are available to load a Track Filter to a palette slot.
+17: **Playlists**: Double-click to load a playlist to the next empty palette slot. Right-click context menus are available to load a Playlist to a palette slot.
+18. **Palette slots**: Each palette slot can hold either a Track Filter or a Playlist.  Double-clicking on an item in a slot will load it. Right-click context menus are available to move items up/down/etc.
+19. **Song table**: shows all of the music in your Music Directory. Click on a column heading to sort that column. Right-click on a song to get a song-specific context menu (e.g. add to playlist, reveal in Finder, etc.).
+20. **Load Status**: various status messages, or error messages
+21. **SD and Audio Status**: SD status shows current dance level for the SD checker mover tab, as well as the current SD Dance name (sequences developed in SD are groups into Dances).  Audio status shows the current audio output device.  Changing the Audio Output device in the Sound control panel OR plugging in a 3.5mm device into the headphone jack will be automatically picked up by SquareDesk.
 
 ## Music Tab (Light Mode, compatibility with older versions of SquareDesk)
 
