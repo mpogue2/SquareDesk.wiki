@@ -149,6 +149,27 @@ This Preferences tab is now obsolete, and the controls in this pane are no longe
 20. **Load Status**: various status messages, or error messages
 21. **SD and Audio Status**: SD status shows current dance level for the SD checker mover tab, as well as the current SD Dance name (sequences developed in SD are groups into Dances).  Audio status shows the current audio output device.  Changing the Audio Output device in the Sound control panel OR plugging in a 3.5mm device into the headphone jack will be automatically picked up by SquareDesk.
 
+## Cuesheet Tab (Dark Mode)
+
+![CuesheetTab](https://github.com/mpogue2/SquareDesk/assets/6316003/4892e24e-173a-41e4-a468-c232fc552851)
+
+The Cuesheet tab provides a separate tab for Lyrics (or Patter) text associated with a song.  The lyrics must either be a .htm, or .html file located in the same directory as the singing call, or in a folder called "lyrics" in your music directory, with a filename that is similar to the MP3's filename (e.g. “ABC 123 - Rocky Top.htm” or “ABC 123 - Rocky Top.html” would be the cuesheets that go with “ABC 123 - Rocky Top.mp3”)
+
+While in the Cuesheet tab, you can scroll up and down with the mouse wheel, or using Page Up/Down keys.
+
+### Editing cuesheets
+When a cuesheet is loaded, you can edit that text by clicking on the UNLOCK FOR EDITING button.  When done, click Save to save your changes, or Save As... to save your changes under a new name.
+
+- When editing text, select the text, then click a button to change the formatting.
+- To clear all formatting, select the text, then click Clear Formatting.
+- Text can have only one of the following formats:  Title, Label, Artist, Header, Lyrics.
+- Any text can also be made bold or italic.
+
+> Note that SquareView uses a separate file called "cuesheet2.css" to indicate what colors are used.
+SquareDesk does NOT use that file, and SquareDesk will try hard to clean up your cuesheet, by embedding
+a CSS file (making each cuesheet self-contained).  SquareDesk will also delete almost all of the junk 
+that MS Word adds when converting a Word doc to HTML.
+
 ## Music Tab (Light Mode, compatibility with older versions of SquareDesk)
 
 ![image](https://user-images.githubusercontent.com/6316003/227836051-442fd8bd-cf7d-4443-ac3f-863c0b3ecb1a.png)
