@@ -14,7 +14,7 @@ I'm looking for general comments, specific comments, suggestions, and especially
 - Intel X86 Mac system + Mac OS X 11.7 (Tested on Big Sur, should work on anything later), OR
 - Apple Silicon Mac system + Mac OS X 13.2 (tested on Ventura and Sonoma on M1 MacBook Air, should work on M2/M3 systems too)
 
-### Linux (coming soon)
+### Linux (TBD)
 
 ### Windows (no longer supported -- contact me if you are interested in supporting it!)
 
