@@ -123,7 +123,34 @@ For example, you might want to put Christmas patter records into <Music Director
 
 This Preferences tab is now obsolete, and the controls in this pane are no longer functional.
 
-## Music Tab
+## Music Tab (Dark Mode)
+
+![DarkMusicTab](https://github.com/mpogue2/SquareDesk/assets/6316003/f00612b0-a7d0-443b-8e44-9922f271568e)
+
+1. **Song Title**: name of the currently-loaded song
+2. **Time-in-song/Length**: where the playback head is right now, and the total length of the song (minutes:seconds)
+3. **STOP button**: stops playback, and rewinds the play position to the beginning. Pressing the ESC key twice will first clear the search field, and then will stop playback.
+4. **PLAY/PAUSE button**: if the player is currently NOT playing, pressing this button will begin playback. If the player is already playing, pressing this button will pause playback at the current position.
+5. **Waveform Display**: you can click and drag the green playback head marker at any time to move the play position to a new spot. Clicking on the Waveform Display to the right or left of the current play position will move the play position to that spot.  Blue brackets ('[' and ']') indicate the loop points.
+6. **Loop Start**: Click on this button to set the Loop Start position to the current playback head position.  This can be optionally quantized to the beat, or to the first beat of a measure.  The MM:ss.sss shows the current loop start point in minutes:seconds.  This can be adjusted to the microsecond.
+7. **Loop End**: Click on this button to set the Loop End position to the current playback head position.  This can be optionally quantized to the beat, or to the first beat of a measure.  The MM:ss.sss shows the current loop start point in minutes:seconds.  This can be adjusted to the microsecond.
+8. **Test Loop**: Starts playback about 5 seconds before the Loop End position, allowing you to hear how "seamless" the loop transition is.
+9. **Pitch slider**: changes the pitch, without changing the tempo. This setting is remembered on a per-song basis.
+10. **Tempo slider**: changes the tempo, without changing the pitch. This setting is remembered on a per-song basis.
+7. **Volume slider**: changes the volume of the song. Note that the main system volume control will affect the volume of all songs. This setting is remembered on a per-song basis.
+8. **Mix slider**: changes the balance between the L and R channels.
+9. **Type, Label, Title fields**: typing anything in these fields will narrow the search. Press ESC
+once or press the Clear Search button to clear this field.
+10. **Three-band EQ sliders (B/M/T)**: changes the Bass, Midrange, and Treble. These settings
+are remembered on a per-song basis.
+11. **VU meter**: shows the instantaneous audio output level (Green = OK, Red = High)
+12. ** Time-in-song/Song length**: shows where you are (minutes:seconds) within the song
+13. **Patter Timer**: shows how much time you've been playing patter. Click once on the “MM:SS” (when visible) to reset the Patter Timer to zero, or press the STOP button, or press the PERIOD key on the keyboard.  Automatically becomes an automatic **Break Timer**, when the song is no longer playing for at least 30 seconds.
+14. **Music list**: shows all of the music in your Music Directory. Click on a column heading to
+sort that column. Right click (or Control-click) on a song to get a song-specific context menu (e.g. add to playlist, or reveal in Finder).
+15. **Analog/digital clock**: When clock coloring is enabled, shows (by color) around the edge of the analog clock what you've been playing and when.  This is another way to see how long a break has been going on, or whether you're behind on your current tip schedule.
+
+## Music Tab (Light Mode, compatibility with older versions of SquareDesk)
 
 ![image](https://user-images.githubusercontent.com/6316003/227836051-442fd8bd-cf7d-4443-ac3f-863c0b3ecb1a.png)
 
