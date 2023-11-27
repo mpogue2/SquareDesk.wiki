@@ -20,7 +20,7 @@ I'm looking for general comments, specific comments, suggestions, and especially
 
 ## Downloading SquareDesk (Mac OS X)
 
-The 1.0.7 release of SquareDesk for both Apple Silicon and Intel X86 is now available on Google Drive.
+The 1.0.7 release of SquareDesk for both Apple Silicon and Intel X86 is now available on Google Drive, as of 2023.11.26.
 
 Anybody with this link should be able to download the V1.0.7 releases:
 
