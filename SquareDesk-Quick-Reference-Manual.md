@@ -6,6 +6,8 @@ The source code is now available as Open Source on GitHub, under GPL2/GPL3 licen
 
 I'm looking for general comments, specific comments, suggestions, and especially bug reports.  Any feedback you can provide would be helpful!
 
+![image](https://github.com/mpogue2/SquareDesk/assets/6316003/c61da38c-1e52-4163-9d93-d622dad2b518)
+
 ## Prerequisites
 
 ### Mac OS
