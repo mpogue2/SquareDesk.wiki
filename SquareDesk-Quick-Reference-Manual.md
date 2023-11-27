@@ -18,6 +18,20 @@ I'm looking for general comments, specific comments, suggestions, and especially
 
 ### Windows (no longer supported -- contact me if you are interested in supporting it!)
 
+## Downloading SquareDesk (Mac OS X)
+
+The 1.0.7 release of SquareDesk for both Apple Silicon and Intel X86 is now available on Google Drive.
+
+Anybody with this link should be able to download the V1.0.7 releases:
+
+> https://drive.google.com/drive/folders/1gLM7LrDGktfrjJj3spl9iX6tdGNQxzXF?usp=sharing
+
+I have tested the Apple Silicon release on a 2020 M1 Macbook Air running MacOS Ventura 13.6.1 and macOS Sonoma 14.1.1 . I have tested the X86 release on a 2017 MacBook Pro running macOS Big Sur 11.7.10.
+
+Installation help and Release Notes for V1.0.7 are located in that same Google Drive folder.
+Be sure to back up your Music Directory before trying any new release, just for safety!
+
+
 ## Installing SquareDesk (Mac OS X)
 
 1. If you have an Intel Mac, make sure you are running Mac OS X 11.7 (Big Sur) or later.  If you have an Apple Silicon M1 Mac, make sure you are running Mac OS X 13.2 (Ventura) or later. Earlier versions of Mac OS may only partially work.  But, let me know what you find!
