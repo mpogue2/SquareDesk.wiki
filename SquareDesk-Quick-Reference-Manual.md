@@ -1,6 +1,6 @@
 ## Overview
 
-SquareDesk is a "Square Dance Caller's Helper", containing a fully-featured music player, lyrics/cuesheet editor, and a sequence designer. SquareDesk contains a powerful MP3 player with independent pitch and speed controls, a quick-search facility, a 3-band equalizer, and a powerful automatic timer capability. It also provides a built-in copy of “sd”, one of the best square dance sequence designers available, adding a graphical view of the square. The Reference tab provides access to TXT, PDF, and HTML files, and you can even run a local copy of Taminations here, if you want to. SquareDesk is native on Mac OS X and Linux, so it's fast and responsive. SquareDesk is also free (as in beer).
+SquareDesk is a "Square Dance Caller's Helper", containing a fully-featured music player, HTML cuesheet editor, and a sequence designer ("checker mover"). SquareDesk contains a powerful MP3 player with independent pitch and speed controls, a powerful search facility, a 3-band equalizer, and a powerful automatic timer capability. It also provides a built-in copy of “sd”, one of the best square dance sequence designers available, adding a graphical view of the square. The Reference tab provides access to TXT, PDF, and HTML files, and you can even run a local copy of Taminations here, if you want to. SquareDesk is native, so it's fast and responsive. SquareDesk is also free (as in beer).
 
 The source code is now available as Open Source on GitHub, under GPL2/GPL3 licenses, so that others can develop new features as well.
 
@@ -9,8 +9,8 @@ I'm looking for general comments, specific comments, suggestions, and especially
 ## Prerequisites
 
 ### Mac OS
-- Intel X86 Mac system + Mac OS X 11.7 (Big Sur or later), OR
-- Apple Silicon M1 Mac system + Mac OS X 13.2 (Ventura or later)
+- Intel X86 Mac system + Mac OS X 11.7 (Tested on Big Sur, should work on anything later), OR
+- Apple Silicon Mac system + Mac OS X 13.2 (tested on Ventura and Sonoma on M1 MacBook Air, should work on M2/M3 systems too)
 
 ### Linux (coming soon)
 
@@ -28,7 +28,7 @@ I'm looking for general comments, specific comments, suggestions, and especially
 
 ### Optional Startup Wizard
 
-There is an optional “Startup Wizard” to help you create the main Music Directory and subdirectories, and to copy some initial MP3 files into it. Select File > Startup Wizard... to get step-by-step help with the initial setup. You generally won't need to do this more than once.
+There is an optional “Startup Wizard” (File > Startup Wizard) to help you create the main Music Directory and subdirectories, and to copy some initial MP3 files into it. Select File > Startup Wizard... to get step-by-step help with the initial setup. You generally won't need to do this more than once.
 
 Note that the Startup Wizard won't actually do anything until you click on “Done” on the last page of the wizard.
 
@@ -40,7 +40,7 @@ Note that the Startup Wizard won't actually do anything until you click on “Do
 
 > Automatic Beat Per Minute (BPM) detection is turned off for songs in the “xtras” folder, and Loop defaults to ON for songs in the “patter” folder. It would also be a good idea to create a subdirectory called “playlists”, to hold the playlist files, which are human-readable CSV files.
 
-3. Put some music files into the subdirectories by copying them there. 
+3. Put some music files (e.g. MP3, WAV, FLAC) into the subdirectories by copying them there. 
 
 > NOTE: You can use Aliases, if you want, to save disk space, but be sure that the alias names end in “.mp3” and not “alias”
 
@@ -48,19 +48,19 @@ Note that the Startup Wizard won't actually do anything until you click on “Do
 
 > If your files are the other way around, e.g. Lovin' You - RR 123.mp3, you can change the filename style in the Preferences dialog. If you use a mix of styles, there's also a “take your best guess” option that works for most filenames.
 
-5. **Searching**: Type something into the Label, Type, or Title fields to search your music titles for matches. Anything containing the string you type will remain in the music selection pane. Note that the search fields work together – you'll only see songs where there is a match for all of the fields that are not blank. Click Clear Search to go back to showing all your music.
+5. **Searching**: Type something into the Search field to search your music titles for matches. Anything containing the string you type will remain in the Song Table pane. Click on the X in the Search box to go back to showing all your music, or press the ESC key.
 
-6. **Sorting**: Clicking on “Type”, “Label”, or “Title” in the header row in the song table will sort by that column.
+6. **Sorting**: Clicking on “Type”, “Label”, or “Title” in the header row in the Song Table will sort by that column.
 
 7. Loading music for playback: Double-click on a music file to load it. When loaded, the title of the song (without the Label part) will appear above the time bar. 
 
-> Note that double-clicking will not start playback immediately (unless you want it to. To do this, go to the Music menu and enable the Autostart Playback option).
+> Note that double-clicking will not start playback immediately (unless you want it to. To do this, go to the Music menu and enable the "Autostart Playback" option).
 
-8. You can then play/pause the music, and change tempo and pitch and volume independently. There's also a 3-band Equalizer (EQ) to balance the bass, midrange, and treble of your music. The Mix slider (aka “Balance”) is designed for balancing music/background vocals, where music is on the L channel, and BGV's are on the R channel (Riverboat has a number of releases that have this feature).
+8. You can then play/pause the music, and change tempo and pitch and volume independently. There's also a 3-band Equalizer (EQ) to balance the bass, midrange, and treble of your music. 
 
-9. Hold down the Control key and click on a song (or Right click on a song), then select “Reveal in Finder” (Mac OS X) to open the folder containing that song.
+9. Hold down the Control key and click on a song (or Right click on a song), then select “Reveal in Finder” to open the folder containing that song.
 
-10. Most functions are also found in the pull-down menus at the top. In addition, there are keyboard shortcuts for most common operations (see the Keyboard Shortcuts section below).
+10. Most functions are also found in the pull-down menus at the top. In addition, there are re-assignable keyboard shortcuts for most common operations (see the Keyboard Shortcuts section below).
 
 ## Preferences
 
@@ -121,7 +121,8 @@ For example, you might want to put Christmas patter records into <Music Director
 
 ## Global FX
 
-This Preferences tab is now obsolete, and the controls in this pane are no longer functional.
+1. **Boost Intelligibility**: adds a gentle suppression of frequencies used by the human voice, to make your calling stand out more.
+2. ** Pan/EQ Volume Compensation**: raises or lowers volume overall, to compensate for volume changes from other pieces of equipment (e.g. an external mixer). Turning it up too high will likely cause clipping distortion.
 
 ## Music Tab (Dark Mode)
 
@@ -180,149 +181,9 @@ TBD
 
 ![ReferenceTab](https://github.com/mpogue2/SquareDesk/assets/6316003/5258de4b-f453-4033-a2c1-dd57716767c1)
 
-TBD
+A .txt, .pdf, or .htm file placed into <MusicDirectory>/reference will show up here. Each file will show up as a separate tab. If your filename starts with a three digit number starting with “1”, you can control the order that the documents will show up as tabs. For example, “100.Basic Definitions.pdf” (a Callerlab definitions document) would show up as the first tab.
 
-## Music Tab (Light Mode, compatibility with older versions of SquareDesk)
+------------------------
+## Music Tab (Light Mode, for compatibility with older versions of SquareDesk)
 
 ![image](https://user-images.githubusercontent.com/6316003/227836051-442fd8bd-cf7d-4443-ac3f-863c0b3ecb1a.png)
-
-### Music controls
-
-1. **STOP button**: stops playback, and rewinds the play position to the beginning. Pressing the ESC key twice will first clear the search fields, and then will stop playback.
-2. **PLAY/PAUSE button**: if the player is currently NOT playing, pressing this button will begin playback. If the player is already playing, pressing this button will pause playback at the current position.
-3. **PREVIOUS/NEXT SONG buttons**: stops playback, and loads the previous/next song visible in the song list.
-4. **Music slider**: you can click and drag the music slider button at any time to move the play position to a new spot. Clicking on the music slider to the right or left of the current play position will move the play position to that spot.  Blue brackets ('[' and ']') indicate the loop points, which can be set on the Patter tab.
-5. **Tempo slider**: changes the tempo, without changing the pitch. This setting is remembered on a per-song basis.
-6. **Pitch slider**: changes the pitch, without changing the tempo. This setting is remembered on a per-song basis.
-7. **Volume slider**: changes the volume of the song. Note that the main system volume control will affect the volume of all songs. This setting is remembered on a per-song basis.
-8. **Mix slider**: changes the balance between the L and R channels.
-9. **Type, Label, Title fields**: typing anything in these fields will narrow the search. Press ESC
-once or press the Clear Search button to clear this field.
-10. **Three-band EQ sliders (B/M/T)**: changes the Bass, Midrange, and Treble. These settings
-are remembered on a per-song basis.
-11. **VU meter**: shows the instantaneous audio output level (Green = OK, Red = High)
-12. ** Time-in-song/Song length**: shows where you are (minutes:seconds) within the song
-13. **Patter Timer**: shows how much time you've been playing patter. Click once on the “MM:SS” (when visible) to reset the Patter Timer to zero, or press the STOP button, or press the PERIOD key on the keyboard.  Automatically becomes an automatic **Break Timer**, when the song is no longer playing for at least 30 seconds.
-14. **Music list**: shows all of the music in your Music Directory. Click on a column heading to
-sort that column. Right click (or Control-click) on a song to get a song-specific context menu (e.g. add to playlist, or reveal in Finder).
-15. **Analog/digital clock**: When clock coloring is enabled, shows (by color) around the edge of the analog clock what you've been playing and when.  This is another way to see how long a break has been going on, or whether you're behind on your current tip schedule.
-
-### Playlists (the “#” column in the song list)
-
-A Playlist is an ordered list of songs, saved in a Playlist File (a CSV file, so it's human-readable).
-
-You can put Playlists anywhere you like on your hard drive, but remember that they contain the full pathname to your songs. If you move the songs themselves, your current playlists will not find them.
-
-To **add an item** to a Playlist, or to move an existing song to the top/bottom of a Playlist, you can either:
-1. Select Playlist > Add to Playlist > at TOP (Mac OS shortcut: ⇧ ⌘ ←)
-2. Select Playlist > Add to Playlist > at BOTTOM (Mac OS shortcut: ⇧ ⌘ →)
-3. Right Click (or Control-click) on a song: Add to TOP of Playlist
-4. Right Click (or Control-click) on a song: Add to BOTTOM of Playlist
-5. Manually add a number to a song in the “#” column.
-
-NOTE: You'll need to click on the blank area in a cell, and then click again a few seconds later (it works just like you change a filename in the Finder/Explorer).
-
-After setting some numbers, you probably want to click on the # column header to sort by number. Songs will be written to the Playlist in “#” order.
-
-Once an item on the Playlist is selected, you can easily **move it up/down** in the playlist order:
-1. Select Playlist > Move song > UP in Playlist (Mac OS shortcut: ⇧ ⌘ ↑)
-2. Select Playlist > Move song > DOWN in Playlist (Mac OS shortcut: ⇧ ⌘ ↓)
-3. Right Click (or Control-click) on a song: Move to TOP of Playlist
-4. Right Click (or Control-click) on a song: Move UP in Playlist
-5. Right Click (or Control-click) on a song: Move DOWN in Playlist
-6. Right Click (or Control-click) on a song: Move to BOTTOM of Playlist
-
-To **remove an item** from the Playlist:
-1. Select Playlist > Remove from Playlist (Mac OS shortcut: ⇧ ⌘ ⌫ )
-2. Right Click on a song: Remove from Playlist
-
-> HINT: You could put the same number on more than one song, but when that Playlist loads again, the order might not be the same. It's a lot more predictable to give each song in the Playlist a unique number.
-
-To **go to the next/previous song** in the Playlist:
-1. Click on the >>| button to go to the next song in the song list. 
-2. Click on the |<< button to go to the previous song in the song list.
-
-> NOTE: These buttons do not go to the next numbered song, they go to the next song in the currently visible sort order. If you want to go to the next song in playlist, make sure that the songs are sorted by the “#” column.
-
-To **clear** the Playlist:
-1. Select Playlists > Clear Playlist to clear all the Playlist numbers. The Tempo and Pitch you've selected in the current session are not affected.
-   
-> Hint: You could setup a playlist for each Club you call for, or try the Sessions feature.
-
-## Lyrics/Patter tab
-
-![image](https://user-images.githubusercontent.com/6316003/227836178-5432d4e0-f914-43fd-b5de-49656873e621.png)
-
-The Lyrics tab provides a separate tab for Lyrics (or Patter) text associated with a song.  Currently, the lyrics must either be:
-
-1. a .htm, or .html file located in the same directory as the singing call, or in a folder called "lyrics" in your music directory, with a filename that is similar to the MP3's filename (e.g. “ABC 123 - Rocky Top.htm” or “ABC 123 - Rocky Top.html” would be the cuesheets that go with “ABC 123 - Rocky Top.mp3”), or
-
-2. [MAC ONLY] embedded in the MP3 file itself (NOTE: iTunes/Mac can add lyrics to an MP3 file: select the file, right click and choose Get Info, and click on the Lyrics tab).
-
-In either case, if lyrics are available, the “Lyrics” tab will change to “*Lyrics” (with a star) to indicate that lyrics are available.  Click on the Lyrics tab to view the lyrics.  While in the Lyrics tab, you can scroll up and down with the mouse wheel, or using Page Up/Down keys.
-
-### Downloading matching cuesheets
-To download lyrics that might match your singing calls, you don't have to download all the lyrics for all singing calls.  Choose File > Download Matching Cuesheets..., and we'll check to see which cuesheet/lyrics files might match, and we'll download them for you, to the <MusicDirectory>/lyrics/downloaded folder.
-
-If more than one cuesheet/lyrics file name matches the currently loaded song, all of the matches are available in a dropdown menu on the Lyrics/Patter tab.  Choose the one you want, and SquareDesk will remember your choice the next time that song is loaded.  
-
-The matching function is "fuzzy", that is, the cuesheet name does not need to be an exact match to the MP3 filename.  Any name that is "close" will show up in the dropdown menu.  You have some control over this in Preferences.  If "Music Names" is set to "Best Guess", then all of the following will probably match to "ABC 123 - Rocky Top.mp3":
-
-- "ABC123-Rocky Top (fast).htm"
-- "Rocky Top - ABC123.html"
-- "This is Rocky Top.htm"
-
-### In and Out points
-On the Lyrics tab, you can also set end-of-Introduction (“Intro”)  and start-of-last-section (“Outro” = opposite of “Intro”) points for singing calls. By doing so, the colors that indicate which verse you're in will show the correct times.  These settings will be remembered on a per-song basis.
-
-### Loop points for patter
-When a Patter song is loaded, the "Lyrics" tab becomes the “Patter” tab.  You can have text associated with Patter songs, using the same file naming scheme as for Lyrics.  If Patter is loaded, the Intro/Outro buttons become Start and End Loop buttons.  
-
-Use the Test Loop button to hear the last 5 seconds of patter before the End Loop point, and to hear the jump back to the Start Loop point.  This is a fast way to check for a "seamless" loop. Use the numeric loop fields to set the loop points accurate to the millisecond.
-
-### Editing cuesheets
-When Lyrics/Patter text is loaded, you edit that text, by clicking on the UNLOCK FOR EDITING button.  When done, click Save As... to save your changes under a new name.
-
-- When editing text, select the text, then click a button to change the formatting.
-- To clear all formatting, select the text, then click Clear Formatting.
-- Text can have only one of the following formats:  Title, Label, Artist, Header, Lyrics.
-- Any text can also be made bold or italic.
-
-> Note that SquareView uses a separate file called "cuesheet2.css" to indicate what colors are used.
-SquareDesk does NOT use that file, and SquareDesk will try hard to clean up your cuesheet, by embedding
-a CSS file (making each cuesheet self-contained).  SquareDesk will also delete almost all of the junk 
-that MS Word adds when converting a Word doc to HTML.
-
-## SD tab
-
-![image](https://user-images.githubusercontent.com/6316003/227836307-0a685439-d79f-4fd4-a240-04f391cba55b.png)
-
-TBD
-
-## Dance Programs tab
-
-![image](https://user-images.githubusercontent.com/6316003/227836356-d6125255-a734-4ef4-b7fe-b31ac6a3c08d.png)
-
-It is convenient to track what you've taught in your classes using the Dance Programs tab. If you have a custom teaching order, create a file in <MusicDirectory>/Reference/XXX.YYYY.txt, where 0XX is a three-digit number starting with zero, and YYY is the name of the teaching order.
-
-The XXX number determines the order in the Dance Program dropdown list. The YYY is the name that will appear in the dropdown list.
-Inside that file, each line should have a Teach order number/name, a comma, and the name of the call.
-
-For example, `010.Blast Class.txt` might look like this:
-
-`1, Circle Left / Circle Right`
-
-`2, Forward and Back`
-
-`3, Dosado / Dosado to a Wave`
-
-`4, Swing`
-
-Click on a checkbox to mark that call taught. The date will be automatically recorded.
-Click Clear Checks, to clear all of the checkmarks (e.g. if the class is starting again).
-
-## Reference tab
-
-![image](https://user-images.githubusercontent.com/6316003/227836390-4492f605-c045-4955-baa7-05e6c794add7.png)
-
-A .txt, .pdf, or .htm file placed into <MusicDirectory>/reference will show up here. Each file will show up as a separate tab. If your filename starts with a three digit number starting with “1”, you can control the order that the documents will show up as tabs. For example, “100.Basic Definitions.pdf” (a Callerlab definitions document) would show up as the first tab.
