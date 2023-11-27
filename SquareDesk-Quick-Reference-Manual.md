@@ -125,9 +125,9 @@ This Preferences tab is now obsolete, and the controls in this pane are no longe
 
 ## Music Tab (Dark Mode)
 
-![DarkMusicTab](https://github.com/mpogue2/SquareDesk/assets/6316003/f00612b0-a7d0-443b-8e44-9922f271568e)
+![DarkMusicTab](https://github.com/mpogue2/SquareDesk/assets/6316003/fece1ea0-b9b6-4112-b1d9-b170155d9362)
 
-1. **Song Title**: name of the currently-loaded song
+1. **Song Title**: name of the currently-loaded song 
 2. **Time-in-song/Length**: where the playback head is right now, and the total length of the song (minutes:seconds)
 3. **STOP button**: stops playback, and rewinds the play position to the beginning. Pressing the ESC key twice will first clear the search field, and then will stop playback.
 4. **PLAY/PAUSE button**: if the player is currently NOT playing, pressing this button will begin playback. If the player is already playing, pressing this button will pause playback at the current position.
