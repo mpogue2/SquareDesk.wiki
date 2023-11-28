@@ -138,7 +138,7 @@ For example, you might want to put Christmas patter records into <Music Director
 ## Global FX
 
 1. **Boost Intelligibility**: adds a gentle suppression of frequencies used by the human voice, to make your calling stand out more.
-2. ** Pan/EQ Volume Compensation**: raises or lowers volume overall, to compensate for volume changes from other pieces of equipment (e.g. an external mixer). Turning it up too high will likely cause clipping distortion.
+2. **Pan/EQ Volume Compensation**: raises or lowers volume overall, to compensate for volume changes from other pieces of equipment (e.g. an external mixer). Turning it up too high will likely cause clipping distortion.
 
 ## Music Tab (Dark Mode)
 
@@ -174,6 +174,13 @@ The Cuesheet tab provides a separate tab for Lyrics (or Patter) text associated 
 
 While in the Cuesheet tab, you can scroll up and down with the mouse wheel, or using Page Up/Down keys.
 
+1. **Song Position**: Click on the Song Position slider to jump within a song.  The blue '[' and ']' indicate where the loop points are.
+2. **Time in track**: Tells you where the playback head is in the track.
+3. **Loop controls**: These controls work the same as their counterparts on the Music tag.  Use Start Loop/End Loop to set loop points, and their exact times are shown in the MM:SS.sss boxes.  
+4. **Style buttons**: When the cuesheet is unlocked for editing, you can highlight some cuesheet text, and then click one of these buttons to change the text style.  "B" = bold, "I" = italic.  Highlight text and click the Clear Formatting button to get rid of any existing formatting.
+5. **Unlock for editing button**: Click this to make the cuesheet editable.
+6. **Simple HTML editor**: This is a simple WYSIWYG (What You See Is What You Get) editor for HTML.  
+
 ### Editing cuesheets
 When a cuesheet is loaded, you can edit that text by clicking on the UNLOCK FOR EDITING button.  When done, click Save to save your changes, or Save As... to save your changes under a new name.
 
@@ -183,15 +190,28 @@ When a cuesheet is loaded, you can edit that text by clicking on the UNLOCK FOR 
 - Any text can also be made bold or italic.
 
 > Note that SquareView uses a separate file called "cuesheet2.css" to indicate what colors are used.
-SquareDesk does NOT use that file, and SquareDesk will try hard to clean up your cuesheet, by embedding
+SquareDesk does NOT use that file, and SquareDesk will try hard to clean up your cuesheet by embedding
 a CSS file (making each cuesheet self-contained).  SquareDesk will also delete almost all of the junk 
-that MS Word adds when converting a Word doc to HTML.
+that Microsoft Word adds when converting a Word doc to HTML.  The resulting cuesheet can be opened and 
+edited using any text editor.  It can also be emailed to a friend, without having to also include the 
+'cuesheet2.css' file.
 
 ## SD Tab (Dark Mode)
 
 ![SDTab](https://github.com/mpogue2/SquareDesk/assets/6316003/a821f969-9538-49f6-9d8b-6603ac609a94)
 
-TBD
+- Click 'New' to make a new sequence, and to make it editable.
+- Type calls into the text edit box at the bottom of the sequence.
+- Click 'Save' to save that sequence.
+- When not editing, you can use:
+- - Up/Down arrows to move up and down within the sequence
+- - Left/Right arrows to move between sequences
+- - function keys (F1,F2,F3,F4) to move between sets of sequences (called 'frames')
+- - press 'G' to mark a sequence 'good', or 'B' to mark a sequence 'bad'.  In both cases, it automatically moves to the next sequence.
+- You can make a new Dance by creating a new folder (in Finder) in &lt;MusicDirectory&gt;/sd/dances .  Each dance is a collection of frames, which in turn is a collection of sequences.
+- Deleted sequences are remembered in a file called "deleted.txt".
+- A record of which sequences were used is kept in a file called "sequenceUsed.csv".
+- Sequences that you design are associated with your userID and authorID, in a file called ".squaredesk/metadata.csv", which can be manually edited to setup your name.  All sequences are given a globally unique identifier, in part based on your userID (which is automatically assigned to you when you start SquareDesk).
 
 ## Reference Tab (Dark Mode)
 
