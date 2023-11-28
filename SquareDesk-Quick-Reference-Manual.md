@@ -200,7 +200,8 @@ edited using any text editor.  It can also be emailed to a friend, without havin
 
 ![SDTab](https://github.com/mpogue2/SquareDesk/assets/6316003/a821f969-9538-49f6-9d8b-6603ac609a94)
 
-- Click 'New' to make a new sequence, and to make it editable.
+- Click 'New' to make a new sequence, and to make it editable. 
+- Click 'Unlock' with an existing sequence, to make it editable.  
 - Type calls into the text edit box at the bottom of the sequence.
 - Click 'Save' to save that sequence.
 - When not editing, you can use:
@@ -211,7 +212,7 @@ edited using any text editor.  It can also be emailed to a friend, without havin
 - You can make a new Dance by creating a new folder (in Finder) in &lt;MusicDirectory&gt;/sd/dances .  Each dance is a collection of frames, which in turn is a collection of sequences.
 - Deleted sequences are remembered in a file called "deleted.txt".
 - A record of which sequences were used is kept in a file called "sequenceUsed.csv".
-- Sequences that you design are associated with your userID and authorID, in a file called ".squaredesk/metadata.csv", which can be manually edited to setup your name.  All sequences are given a globally unique identifier, in part based on your userID (which is automatically assigned to you when you start SquareDesk).
+- Sequences that you design are associated with your userID and authorID, in a file called ".squaredesk/metadata.csv", which can be manually edited to setup your name.  All sequences are given a globally unique identifier, in part based on your userID (which is automatically assigned to you when you start SquareDesk). New sequences are automatically assigned a new globally unique identifier. Edited sequences are given a new globally unique identifier, to distinguish them from the old sequence.
 
 ## Reference Tab (Dark Mode)
 
