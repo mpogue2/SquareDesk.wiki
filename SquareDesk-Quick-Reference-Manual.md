@@ -212,7 +212,7 @@ edited using any text editor.  It can also be emailed to a friend, without havin
 - You can make a new Dance by creating a new folder (in Finder) in &lt;MusicDirectory&gt;/sd/dances .  Each dance is a collection of frames, which in turn is a collection of sequences.
 - Deleted sequences are remembered in a file called "deleted.txt".
 - A record of which sequences were used is kept in a file called "sequenceUsed.csv".
-- Sequences that you design are associated with your userID and authorID, in a file called ".squaredesk/metadata.csv", which can be manually edited to setup your name.  All sequences are given a globally unique identifier, in part based on your userID (which is automatically assigned to you when you start SquareDesk). New sequences are automatically assigned a new globally unique identifier. Edited sequences are given a new globally unique identifier, to distinguish them from the old sequence.
+- Sequences that you design are associated with your userID and authorID, in a file called ".squaredesk/metadata.csv", which can be manually edited to setup your name.  All sequences are given a globally unique identifier, in part based on your userID (which is automatically assigned to you when you start SquareDesk). New sequences are automatically assigned a new globally unique identifier. Edited sequences are given a new globally unique identifier, to distinguish them from the old sequence.  The metadata file is current a hidden file in the Music Directory.  You can see these files by using Finder, and pressing Cmd-Shift-period (press Cmd-Shift-period a second time to hide the normally-hidden files).  
 
 ## Reference Tab (Dark Mode)
 
