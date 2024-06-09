@@ -144,6 +144,8 @@ For example, you might want to put Christmas patter records into <Music Director
 
 ![DarkMusicTab2](https://raw.githubusercontent.com/mpogue2/SquareDesk/c0dd80fcd91b16f60e6aa810b94c1128c8a8383e/SquareDesk-DEV/test123/docs/graphics/darkMusicTab_with_bubbles.png)
 
+![DarkMusicTab3](https://raw.githubusercontent.com/mpogue2/SquareDesk/master/SquareDesk-DEV/test123/docs/graphics/darkMusicTab_with_bubbles.png)
+
 1. **Song Title**: name of the currently-loaded song 
 2. **Time-in-song/Length**: where the playback head is right now, and the total length of the song (minutes:seconds)
 3. **STOP button**: stops playback, and rewinds the play position to the beginning. Pressing the ESC key twice will first clear the search field, and then will stop playback.
