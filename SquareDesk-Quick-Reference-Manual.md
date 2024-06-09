@@ -6,6 +6,7 @@ The source code is now available as Open Source on GitHub, under GPL2/GPL3 licen
 
 I'm looking for general comments, specific comments, suggestions, and especially bug reports.  Any feedback you can provide would be helpful!
 
+The soon-to-be-release version 1.0.8 looks like this:
 ![image](https://raw.githubusercontent.com/mpogue2/SquareDesk/master/SquareDesk-DEV/test123/docs/graphics/DarkMusicTab.png)
 
 ## Prerequisites
