@@ -6,7 +6,7 @@ The source code is now available as Open Source on GitHub, under GPL2/GPL3 licen
 
 I'm looking for general comments, specific comments, suggestions, and especially bug reports.  Any feedback you can provide would be helpful!
 
-![image](https://github.com/mpogue2/SquareDesk/assets/6316003/098a0553-c837-46de-be8c-e52f3a82bf59)
+![image](https://raw.githubusercontent.com/mpogue2/SquareDesk/master/SquareDesk-DEV/test123/docs/graphics/DarkMusicTab.png)
 
 ## Prerequisites
 
@@ -141,8 +141,6 @@ For example, you might want to put Christmas patter records into <Music Director
 2. **Pan/EQ Volume Compensation**: raises or lowers volume overall, to compensate for volume changes from other pieces of equipment (e.g. an external mixer). Turning it up too high will likely cause clipping distortion.
 
 ## Music Tab (Dark Mode)
-
-![DarkMusicTab2](https://raw.githubusercontent.com/mpogue2/SquareDesk/c0dd80fcd91b16f60e6aa810b94c1128c8a8383e/SquareDesk-DEV/test123/docs/graphics/darkMusicTab_with_bubbles.png)
 
 ![DarkMusicTab3](https://raw.githubusercontent.com/mpogue2/SquareDesk/master/SquareDesk-DEV/test123/docs/graphics/darkMusicTab_with_bubbles.png)
 
