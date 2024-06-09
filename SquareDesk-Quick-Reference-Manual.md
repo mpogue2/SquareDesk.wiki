@@ -142,15 +142,13 @@ For example, you might want to put Christmas patter records into <Music Director
 
 ## Music Tab (Dark Mode)
 
-![DarkMusicTab](https://github.com/mpogue2/SquareDesk/assets/6316003/fece1ea0-b9b6-4112-b1d9-b170155d9362)
-
 ![DarkMusicTab2](https://raw.githubusercontent.com/mpogue2/SquareDesk/c0dd80fcd91b16f60e6aa810b94c1128c8a8383e/SquareDesk-DEV/test123/docs/graphics/darkMusicTab_with_bubbles.png)
 
 1. **Song Title**: name of the currently-loaded song 
 2. **Time-in-song/Length**: where the playback head is right now, and the total length of the song (minutes:seconds)
 3. **STOP button**: stops playback, and rewinds the play position to the beginning. Pressing the ESC key twice will first clear the search field, and then will stop playback.
 4. **PLAY/PAUSE button**: if the player is currently NOT playing, pressing this button will begin playback. If the player is already playing, pressing this button will pause playback at the current position.
-5. **Waveform Display**: you can click and drag the green playback head marker at any time to move the play position to a new spot. Clicking on the Waveform Display to the right or left of the current play position will move the play position to that spot.  Blue brackets ('[' and ']') indicate the loop points.  If Normalization is turned on (Music > Normalize Track Audio), the waveform display will reflect the new normalized audio, with peaks scaled to the 1.0 mark.
+5. **Waveform Display**: you can click and drag the green playback head marker at any time to move the play position to a new spot. Clicking on the Waveform Display to the right or left of the current play position will move the play position to that spot.  Blue brackets ('[' and ']') indicate the loop points.  If Normalization is turned on (Music > Normalize Track Audio), the waveform display will reflect the new normalized audio, with peaks scaled to the 1.0 mark.  Waveform colors reflect different "musical sections" in the song, making it easier to set loop points at the beginning or end of those sections.
 6. **Loop Start**: Click on this button to set the Loop Start position to the current playback head position.  This can be optionally quantized to the beat, or to the first beat of a measure.  The MM:ss.sss shows the current loop start point in minutes:seconds.  This can be adjusted to the microsecond.
 7. **Loop End**: Click on this button to set the Loop End position to the current playback head position.  This can be optionally quantized to the beat, or to the first beat of a measure.  The MM:ss.sss shows the current loop start point in minutes:seconds.  This can be adjusted to the microsecond.
 8. **Test Loop**: Starts playback about 5 seconds before the Loop End position, allowing you to hear how "seamless" the loop transition is.
@@ -167,6 +165,7 @@ For example, you might want to put Christmas patter records into <Music Director
 19. **Song table**: shows all of the music in your Music Directory. Click on a column heading to sort that column. Right-click on a song to get a song-specific context menu (e.g. add to playlist, reveal in Finder, etc.).
 20. **Load Status**: various status messages, or error messages
 21. **SD and Audio Status**: SD status shows current dance level for the SD checker mover tab, as well as the current SD Dance name (sequences developed in SD are groups into Dances).  Audio status shows the current audio output device.  Changing the Audio Output device in the Sound control panel OR plugging in a 3.5mm device into the headphone jack will be automatically picked up by SquareDesk.
+22. **Audition song**: Press and hold to listen to a song without loading it.
 
 ## Cuesheet Tab (Dark Mode)
 
