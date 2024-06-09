@@ -6,7 +6,7 @@ The source code is now available as Open Source on GitHub, under GPL2/GPL3 licen
 
 I'm looking for general comments, specific comments, suggestions, and especially bug reports.  Any feedback you can provide would be helpful!
 
-The soon-to-be-release version 1.0.8 looks like this:
+The soon-to-be-released version 1.0.8 looks like this:
 ![image](https://raw.githubusercontent.com/mpogue2/SquareDesk/master/SquareDesk-DEV/test123/docs/graphics/DarkMusicTab.png)
 
 ## Prerequisites
@@ -15,7 +15,7 @@ The soon-to-be-release version 1.0.8 looks like this:
 - Intel X86 Mac system + Mac OS X 11.7 (Tested on Big Sur, should work on anything later), OR
 - Apple Silicon Mac system + Mac OS X 13.2 (tested on Ventura and Sonoma on M1 MacBook Air, should work on M2/M3 systems too)
 
-### Linux (TBD)
+### Linux (no longer supported -- contact me if you are interested in supporting it!)
 
 ### Windows (no longer supported -- contact me if you are interested in supporting it!)
 
@@ -40,6 +40,8 @@ Be sure to back up your Music Directory before trying any new release, just for 
 2. Install SquareDesk by first double-clicking on the `SquareDesk_<version>.dmg` file. Then, drag the SquareDesk icon to the Applications icon.  This makes a copy of SquareDesk in your Applications folder.
 
 3. If you ever need to uninstall, just drag SquareDesk from your Applications folder to the Trash.
+
+> Before starting SquareDesk, if you have an Apple Silicon Mac, please make sure that Rosetta is installed.  If you have a brand new Apple Silicon laptop WITHOUT Rosetta, you'll be able to start SquareDesk, but when you load any song it will crash, due to lack of Rosetta.  To install Rosetta, you just have to download any Intel X86 Mac application and run it once, and it will ask you whether you want Rosetta installed (you do).  Most Apple Silicon users have probably already done this, since there are lots of Intel X86-only programs out there for the Mac.
 
 ## Start using SquareDesk
 
