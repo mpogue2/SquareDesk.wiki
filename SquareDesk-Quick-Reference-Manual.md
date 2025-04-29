@@ -5,14 +5,17 @@ SquareDesk is a "Square Dance Caller's Helper", containing a fully-featured musi
 The source code is now available as Open Source on GitHub, under GPL2/GPL3 licenses, so that others can develop new features as well.
 
 I'm looking for general comments, specific comments, suggestions, and especially bug reports.  Any feedback you can provide would be helpful!
-Version 1.0.8 looks like this:
+
+
+Version 1.0.8 looks like this (Dark Mode):
+
+
 ![image](https://raw.githubusercontent.com/mpogue2/SquareDesk/master/SquareDesk-DEV/test123/docs/graphics/DarkMusicTab.png)
 
 ## Prerequisites
 
-### Mac OS
-- Intel X86 Mac system + Mac OS X 11.7 (Tested on Big Sur, should work on anything later), OR
-- Apple Silicon Mac system + Mac OS X 13.2 + Rosetta 2 (tested on Ventura and Sonoma on M1 MacBook Air, should work on M2/M3 systems too)
+### Mac OS (Apple Silicon)
+- Apple Silicon Mac system + Mac OS X 13.2 (or later) + Rosetta 2 (tested on Sequoia on M4 MacBook Air, should work on all M1/M2/M3 systems)
 
 ### Linux (no longer supported -- contact me if you are interested in supporting it!)
 
@@ -20,30 +23,26 @@ Version 1.0.8 looks like this:
 
 ## Downloading SquareDesk (Mac OS X)
 
-The 1.0.8 release of SquareDesk for Apple Silicon is now available on Google Drive, as of 2024.06.09.
+Prereleases of SquareDesk for Apple Silicon (M1/M2/M3/M4) are now available on Google Drive.
+SquareDesk is in active development, and new prereleases are posted as they become available.  
+Installation instructions can be found in that same Google Drive folder.
 
-Anybody with this link should be able to download the V1.0.8 release:
+Anybody with this link should be able to download the latest SquareDesk prerelease:
 
-> https://drive.google.com/drive/folders/1gLM7LrDGktfrjJj3spl9iX6tdGNQxzXF?usp=sharing
-
-I have tested the Apple Silicon release on a 2020 M1 Macbook Air running macOS Sonoma 14.1.1 . 
-The X86 release is still on version 1.0.7, which I have tested the X86 release on a 2017 
-MacBook Pro running macOS Big Sur 11.7.10.  I'll create an X86 version of 1.0.8, if Beta testing
-of version 1.0.8 goes ok on Apple Silicon.
-
-Installation help and Release Notes for V1.0.8 are located in that same Google Drive folder.
+[> https://drive.google.com/drive/folders/1gLM7LrDGktfrjJj3spl9iX6tdGNQxzXF?usp=sharing
+](https://drive.google.com/drive/folders/1SWRqs1nQf0l_gm3AZPYjDyK8DdEIB13b?usp=sharing)
 
 > **Be sure to back up your Music Directory before trying any new release, just for safety!**
 
 ## Installing SquareDesk (Mac OS X)
 
-1. If you have an Intel Mac, make sure you are running Mac OS X 11.7 (Big Sur) or later.  If you have an Apple Silicon M1 Mac, make sure you are running Mac OS X 13.2 (Ventura) or later. Earlier versions of Mac OS may only partially work.  But, let me know what you find!
+1. If you have an Apple Silicon M1/M2/M3/M4 Mac, make sure you are running Mac OS X 15.4 (Sequoia) or later. Earlier versions of Mac OS might work, but may have problems.  If you do choose to install on an earlier version of MacOS, please let me know what you find!
 
 2. Install SquareDesk by first double-clicking on the `SquareDesk_<version>.dmg` file. Then, drag the SquareDesk icon to the Applications icon.  This makes a copy of SquareDesk in your Applications folder.
 
 3. If you ever need to uninstall, just drag SquareDesk from your Applications folder to the Trash.
 
-> Before starting SquareDesk, if you have an Apple Silicon Mac, please make sure that Rosetta is installed.  If you have a brand new Apple Silicon laptop WITHOUT Rosetta, you'll be able to start SquareDesk, but when you load any song it will crash, due to lack of Rosetta.  To install Rosetta, you just have to download any Intel X86 Mac application and run it once, and it will ask you whether you want Rosetta installed (you do).  Most Apple Silicon users have probably already done this, since there are lots of Intel X86-only programs out there for the Mac.
+> Before starting SquareDesk, if you have an Apple Silicon Mac, please make sure that Rosetta is installed.  If you have a brand new Apple Silicon laptop WITHOUT Rosetta, you'll be able to start SquareDesk, but when you load any song it will crash, due to lack of Rosetta.  To install Rosetta, you just have to download any Intel X86 Mac application and run it once, and it will ask you whether you want Rosetta installed (you do).  Most Apple Silicon users have probably already done this, since there are lots of Intel X86-only programs out there for the Mac.  Other methods for checking this are in the HOW_TO_INSTALL document in the Prereleases folder.
 
 4. NOTE: Multiple different versions of SquareDesk are OK on a single system, as long as you only run one of them at a time.
 
@@ -227,8 +226,3 @@ edited using any text editor.  It can also be emailed to a friend, without havin
 ![ReferenceTab](https://github.com/mpogue2/SquareDesk/assets/6316003/5258de4b-f453-4033-a2c1-dd57716767c1)
 
 A .txt, .pdf, or .htm file placed into <MusicDirectory>/reference will show up here. Each file will show up as a separate tab. If your filename starts with a three digit number starting with “1”, you can control the order that the documents will show up as tabs. For example, “100.Basic Definitions.pdf” (a Callerlab definitions document) would show up as the first tab.
-
-------------------------
-## Music Tab (Light Mode, for compatibility with older versions of SquareDesk)
-
-![image](https://user-images.githubusercontent.com/6316003/227836051-442fd8bd-cf7d-4443-ac3f-863c0b3ecb1a.png)
