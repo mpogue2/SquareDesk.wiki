@@ -15,11 +15,13 @@ Version 1.0.8 looks like this (Dark Mode):
 ## Prerequisites
 
 ### Mac OS (Apple Silicon)
-- Apple Silicon Mac system + Mac OS X 13.2 (or later) + Rosetta 2 (tested on Sequoia on M4 MacBook Air, should work on all M1/M2/M3 systems)
+- Apple Silicon Mac system (SquareDesk has been tested on Sequoia on M4 MacBook Air, and it should work on all M1/M2/M3/M4 systems) + Mac OS X 15.4 (or later) + Rosetta 2
 
 ### Linux (no longer supported -- contact me if you are interested in supporting it!)
 
 ### Windows (no longer supported -- contact me if you are interested in supporting it!)
+
+### Mac OS (Intel X86 Silicon is no longer supported -- contact me if you are interested in supporting it!)
 
 ## Downloading SquareDesk (Mac OS X)
 
