@@ -7,8 +7,11 @@ The source code is now available as Open Source on GitHub, under GPL2/GPL3 licen
 I'm looking for general comments, specific comments, suggestions, and especially bug reports.  Any feedback you can provide would be helpful!
 
 
-Version 1.0.8 looks like this (Dark Mode):
+SquareDesk looks like this (Light Mode):
 
+![LightModeMusicTab](https://github.com/user-attachments/assets/23e0c20c-1619-4ba9-9b24-13f5aa9bf4e6)
+
+And in Dark Mode:
 
 ![image](https://raw.githubusercontent.com/mpogue2/SquareDesk/master/SquareDesk-DEV/test123/docs/graphics/DarkMusicTab.png)
 
