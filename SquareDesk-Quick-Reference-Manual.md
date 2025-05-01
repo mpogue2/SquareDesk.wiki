@@ -4,7 +4,7 @@ SquareDesk is a "Square Dance Caller's Helper", containing a fully-featured musi
 
 The source code is now available as Open Source on GitHub, under GPL2/GPL3 licenses, so that others can develop new features as well.
 
-I'm looking for general comments, specific comments, suggestions, and especially bug reports.  Any feedback you can provide would be helpful!
+**No fees, no payments, ever. Feel free to install and use it! All I ask is that you let me know about any bugs you find, or any suggestions you have for making it better.**
 
 
 SquareDesk looks like this (Light Mode):
