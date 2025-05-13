@@ -18,13 +18,14 @@ And in Dark Mode:
 ## Prerequisites
 
 ### Mac OS (Apple Silicon)
-- Apple Silicon Mac system (SquareDesk has been tested on Sequoia on M4 MacBook Air, and it should work on all M1/M2/M3/M4 systems) + Mac OS X 15.4 (or later) + Rosetta 2
+- Apple Silicon Mac system (SquareDesk has been tested on Sequoia on M4 MacBook Air, and it should work on all M1/M2/M3/M4 systems) + Mac OS X 15.4 (or later)
+
+### Mac OS (Intel X86 Silicon) is no longer supported -- contact me if you are interested in supporting it!
 
 ### Linux (no longer supported -- contact me if you are interested in supporting it!)
 
 ### Windows (no longer supported -- contact me if you are interested in supporting it!)
 
-### Mac OS (Intel X86 Silicon is no longer supported -- contact me if you are interested in supporting it!)
 
 ## Downloading SquareDesk (Mac OS X)
 
@@ -46,8 +47,6 @@ Anybody with this link should be able to download the latest SquareDesk prerelea
 2. Install SquareDesk by first double-clicking on the `SquareDesk_<version>.dmg` file. Then, drag the SquareDesk icon to the Applications icon.  This makes a copy of SquareDesk in your Applications folder.
 
 3. If you ever need to uninstall, just drag SquareDesk from your Applications folder to the Trash.
-
-> Before starting SquareDesk, if you have an Apple Silicon Mac, please make sure that Rosetta is installed.  If you have a brand new Apple Silicon laptop WITHOUT Rosetta, you'll be able to start SquareDesk, but when you load any song it will crash, due to lack of Rosetta.  To install Rosetta, you just have to download any Intel X86 Mac application and run it once, and it will ask you whether you want Rosetta installed (you do).  Most Apple Silicon users have probably already done this, since there are lots of Intel X86-only programs out there for the Mac.  Other methods for checking this are in the HOW_TO_INSTALL document in the Prereleases folder.
 
 4. NOTE: Multiple different versions of SquareDesk are OK on a single system, as long as you only run one of them at a time.
 
