@@ -73,14 +73,17 @@ When using iCloud is to do this:
 * you can check completion by making sure that the down-arrow-in-black-circle is present on your Music Directory in Finder
 
 **Should look like something like this:**
+
 <img width="585" height="20" alt="image" src="https://github.com/user-attachments/assets/fbcbbd36-f22c-4a54-b124-4c513db12aeb" />
 
 If this hasn't been done, it will look something like this (if the folder is not present locally, but you can migrate it back to local storage):
+
 <img width="585" height="20" alt="image" src="https://github.com/user-attachments/assets/f93c2f16-4cdf-4b27-9de4-cc3f18c1d292" />
 
 or this (if the folder has already been downloaded to local storage, but it might still migrate back to Cloud-only):
 
 <img width="585" height="20" alt="image" src="https://github.com/user-attachments/assets/7f4b1c1c-e507-44de-b78d-c471b30c6ebc" />
+
 
 2. Within that Music Directory, create the following subdirectories/folders: patter, singing, vocals, xtras. You can actually use any names you like, but the names “patter”, “singing”, “vocals”, and “xtras” are special, and will be specially colored in the music selection pane. These names and colors can be customized in the Preference dialog.
 
