@@ -71,13 +71,13 @@ Note that the Startup Wizard won't actually do anything until you click on “Do
 > * wait until everything that was previously migrated to the cloud to save space is downloaded again and is present on your local storage device (this can take a long time)
 > * you can check completion by making sure that the down-arrow-in-black-circle is present on your Music Directory in Finder
 >
-> Should look like something like this:
+> The 'keep object loaded' symbol beside the folder indicates that the system keeps the folder:
 > <img width="585" height="20" alt="image" src="https://github.com/user-attachments/assets/fbcbbd36-f22c-4a54-b124-4c513db12aeb" />
 >
-> If this hasn't been done, it will look something like this (if the folder is not present locally, but you can migrate it back to local storage):
+> If this hasn't been done, you see this cloud symbol (if the folder is not present locally, but you can migrate it back to local storage):
 > <img width="585" height="20" alt="image" src="https://github.com/user-attachments/assets/f93c2f16-4cdf-4b27-9de4-cc3f18c1d292" />
 >
-> or this (if the folder has already been downloaded to local storage, but it might still migrate back to Cloud-only):
+> or that (if the folder has already been downloaded to local storage, but it might still migrate back to Cloud-only):
 > <img width="585" height="20" alt="image" src="https://github.com/user-attachments/assets/7f4b1c1c-e507-44de-b78d-c471b30c6ebc" />
 
 
