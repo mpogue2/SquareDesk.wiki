@@ -73,7 +73,7 @@ When using iCloud is to do this:
 * you can check completion by making sure that the down-arrow-in-black-circle is present on your Music Directory in Finder
 
 **Should look like something like this:**
-![alt](url)
+[![alt](url)](https://private-user-images.githubusercontent.com/6316003/522800729-61203ecc-4d06-4bc5-8a76-712fc93be7a0.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjU0OTQwOTUsIm5iZiI6MTc2NTQ5Mzc5NSwicGF0aCI6Ii82MzE2MDAzLzUyMjgwMDcyOS02MTIwM2VjYy00ZDA2LTRiYzUtOGE3Ni03MTJmYzkzYmU3YTAucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI1MTIxMSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNTEyMTFUMjI1NjM1WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9ZGMxYmQ2ZWE4OTNlMTBmN2Q0OWI5NDNkNmMzOTg3NjJiODAyYjEzOTE2MDI0Njg4ZmY5ODRkYzY3Nzk4MGY3NSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.cmFHIrpQo6M9Iw_UfSAt0Q5z2hyeQEsEVZc6GuEqNV4)
 Image
 If this hasn't been done, it will look something like this (if the folder is not present locally, but you can migrate it back to local storage):
 
