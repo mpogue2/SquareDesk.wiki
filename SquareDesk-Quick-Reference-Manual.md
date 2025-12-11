@@ -63,7 +63,7 @@ Note that the Startup Wizard won't actually do anything until you click on “Do
 1. When you first start up SquareDesk, it will create a "Music Directory" for you, called "/Users/&lt;your user name&gt;/SquareDeskMusic".  Everything that SquareDesk needs is contained in this directory.  You can change which folder is used for SquareDesk at any time (see Preferences).
 
 **Note this when using a cloud drive folder as root directory:**
-SquareDesk needs the entire file tree for the Music Directory physically present on your laptop, or else weird things can happen. Some services like iCould are automatically optimizing your disc space wich means that some files that are more rarely used than others will be physically deleted from your disc and reloaded on demand. Reloading only works when your computer has access to the internet. Note that that might clause problems or longer load times. Problems you want to avoid when using Square Desk at stage time. Therefore it advisory to use a 'Keep this folder loaded' option, if available.
+SquareDesk needs the entire file tree for the Music Directory physically present on your laptop, or else weird things can happen. Some services like iCould are automatically optimizing your disc space wich means that some files that are more rarely used than others will be physically deleted from your disc and reloaded on demand. Reloading only works when your computer has access to the internet. Note that that might cause problems or longer load times. Problems you want to avoid when using Square Desk at stage time. Therefore it advisory to use a 'Keep this folder loaded' option, if available.
 
 When using iCloud is to do this:
 
