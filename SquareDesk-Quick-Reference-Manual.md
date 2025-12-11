@@ -62,6 +62,26 @@ Note that the Startup Wizard won't actually do anything until you click on “Do
 
 1. When you first start up SquareDesk, it will create a "Music Directory" for you, called "/Users/&lt;your user name&gt;/SquareDeskMusic".  Everything that SquareDesk needs is contained in this directory.  You can change which folder is used for SquareDesk at any time (see Preferences).
 
+**Note this when using a cloud drive folder as root directory:**
+SquareDesk needs the entire file tree for the Music Directory physically present on your laptop, or else weird things can happen. Some services like iCould are automatically optimizing your disc space wich means that some files that are more rarely used than others will be physically deleted from your disc and reloaded on demand. Reloading only works when your computer has access to the internet. Note that that might clause problems or longer load times. Problems you want to avoid when using Square Desk at stage time. Therefore it advisory to use a 'Keep this folder loaded' option, if available.
+
+When using iCloud is to do this:
+
+* go to your iCloud Drive folder in Finder, and locate your Music Directory
+* Right-click on your Music Directory, and make sure that "Keep Downloaded" is checked
+* wait until everything that was previously migrated to the cloud to save space is downloaded again and is present on your local storage device (this can take a long time)
+* you can check completion by making sure that the down-arrow-in-black-circle is present on your Music Directory in Finder
+
+**Should look like something like this:**
+![alt](url)
+Image
+If this hasn't been done, it will look something like this (if the folder is not present locally, but you can migrate it back to local storage):
+
+Image 
+or this (if the folder has already been downloaded to local storage, but it might still migrate back to Cloud-only):
+
+Image
+
 2. Within that Music Directory, create the following subdirectories/folders: patter, singing, vocals, xtras. You can actually use any names you like, but the names “patter”, “singing”, “vocals”, and “xtras” are special, and will be specially colored in the music selection pane. These names and colors can be customized in the Preference dialog.
 
 > Automatic Beat Per Minute (BPM) detection is turned off for songs in the “xtras” folder, and Loop defaults to ON for songs in the “patter” folder. It would also be a good idea to create a subdirectory called “playlists”, to hold the playlist files, which are human-readable CSV files.
