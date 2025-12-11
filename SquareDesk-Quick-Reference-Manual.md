@@ -62,12 +62,12 @@ Note that the Startup Wizard won't actually do anything until you click on “Do
 
 1. When you first start up SquareDesk, it will create a "Music Directory" for you, called "/Users/&lt;your user name&gt;/SquareDeskMusic".  Everything that SquareDesk needs is contained in this directory.  You can change which folder is used for SquareDesk at any time (see Preferences).
 
-**Note this when using a cloud drive folder as root directory:**
-SquareDesk needs the entire file tree for the Music Directory physically present on your laptop, or else weird things can happen. Some services like iCould are automatically optimizing your disc space wich means that some files that are more rarely used than others will be physically deleted from your disc and reloaded on demand. Reloading only works when your computer has access to the internet. Note that that might cause problems or longer load times. Problems you want to avoid when using Square Desk at stage time. **Therefore it advisory to use a 'Keep this folder loaded' option, if available.**
+> **Note this when using a cloud drive folder as root directory:**
+> SquareDesk needs the entire file tree for the Music Directory physically present on your laptop, or else weird things can happen. Some services like iCould are automatically optimizing your disc space wich means that some files that are more rarely used than others will be physically deleted from your disc and reloaded on demand. Reloading only works when your computer has access to the internet. Note that that might cause problems or longer load times. Problems you want to avoid when using Square Desk at stage time. **Therefore it advisory to use a 'Keep this folder loaded' option, if available.**
 
-When using iCloud is to do this:
+> When using iCloud is to do this:
 
-* go to your iCloud Drive folder in Finder, and locate your Music Directory
+> * go to your iCloud Drive folder in Finder, and locate your Music Directory
 * Right-click on your Music Directory, and make sure that "Keep Downloaded" is checked
 * wait until everything that was previously migrated to the cloud to save space is downloaded again and is present on your local storage device (this can take a long time)
 * you can check completion by making sure that the down-arrow-in-black-circle is present on your Music Directory in Finder
